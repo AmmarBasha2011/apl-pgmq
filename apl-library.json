@@ -1,20 +1,20 @@
 {
-  "name": "pgmq",
-  "package": "pgmq",
-  "version": "1.0.0",
-  "title": "مكتبة pgmq — مكتبة pgmq للغة APL للغة APL",
-  "description": "مكتبة pgmq للغة APL. كلمات عربية للغة APL تلف حزمة pgmq.",
-  "entry": "pgmq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pgmq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pgmq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pgmq"
+ "name": "pgmq",
+ "package": "pgmq",
+ "version": "1.0.0",
+ "title": "مكتبة pgmq للغة APL",
+ "description": "مكتبة pgmq للغة APL. كلمات عربية للغة APL تلف حزمة pgmq.",
+ "entry": "pgmq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pgmq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pgmq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pgmq"
 }
